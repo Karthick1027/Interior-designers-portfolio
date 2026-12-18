@@ -1,0 +1,7 @@
+{
+  "hosting": {
+    "site": "sk-interior-designers",
+    "public": "dist",
+    "ignore": ["**/.*", "**/node_modules/**"]
+  }
+}

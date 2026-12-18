@@ -63,6 +63,7 @@ function template(route, title, description, render, cover = studio.hero) {
   <link rel="icon" href="${url('favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="${url('site.css')}">
   <style>:root{${Object.entries(studio.colors).map(([key, value]) => '--' + key + ':' + value).join(';')}}</style>
   <script src="${url('site.js')}" defer></script>
+  <script type="module" src="${url('firebase-analytics.js')}"></script>
 </head>
 <body class="${route === '' ? 'home' : 'internal'}" id="top">
   <a class="skip-link" href="#main">Skip to content</a>
