@@ -1,0 +1,10 @@
+{
+  "name": "aarna-interiors-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "lint": "node --check src/build.mjs && node --check src/content.mjs && node --check public/site.js"
+  }
+}
