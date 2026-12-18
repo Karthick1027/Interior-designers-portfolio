@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "node src/dev.mjs",
     "build": "node src/build.mjs",
-    "lint": "node --check src/build.mjs && node --check src/content.mjs && node --check public/site.js"
+    "lint": "node --check src/dev.mjs && node --check src/build.mjs && node --check src/content.mjs && node --check public/site.js"
   }
 }

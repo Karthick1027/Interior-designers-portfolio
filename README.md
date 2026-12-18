@@ -2,9 +2,13 @@
 
 A static interior architecture portfolio demo by SK TECH DIGITAL. The site includes the studio, a filterable project collection, individual project galleries, ten services, a design journal and a project enquiry flow. Projects, statistics and testimonials are illustrative. The interior images were generated for the demo.
 
+## Local development
+
+Run `npm run dev` with Node.js 22 or newer, then open `http://127.0.0.1:5173/`. The server rebuilds when files in `src/` or `public/` change. Refresh the browser to see the changes. To choose another port, run `npm run dev -- 5174`.
+
 ## Build
 
-With Node.js 22 or newer, run:
+Run these commands with Node.js 22 or newer.
 
 ```sh
 npm run lint
